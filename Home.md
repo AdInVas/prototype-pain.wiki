@@ -18,3 +18,4 @@ Base mechanics:
 * Injuries
 * Dirtyness
 * Fluid crafting
+* Moodles
