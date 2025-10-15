@@ -1,0 +1,1 @@
+Mod inspired by First aid mod and game Casualties:Unknown / Scav prototype
