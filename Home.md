@@ -6,7 +6,7 @@ This mod aims to create a harder, gritty survival experience where every injury 
 
 ***
 Base mechanics:
-* [Blood](url)
+* [Blood](https://github.com/AdInVas/prototype-pain/wiki/Blood)
 * Pain
 * Limb health
 * Consiousness
