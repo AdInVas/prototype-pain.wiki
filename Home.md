@@ -6,7 +6,7 @@ This mod aims to create a harder, gritty survival experience where every injury 
 
 ***
 Base mechanics:
-* Blood
+* [Blood](url)
 * Pain
 * Limb health
 * Consiousness
