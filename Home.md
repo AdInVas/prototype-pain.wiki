@@ -11,7 +11,7 @@ Base mechanics:
 * [Limb health](https://github.com/AdInVas/prototype-pain/wiki/Limb-health)
 * [Consiousness](https://github.com/AdInVas/prototype-pain/wiki/Consiousness)
 * [Infection](https://github.com/AdInVas/prototype-pain/wiki/Infection)
-* Immunity
+* [Immunity](https://github.com/AdInVas/prototype-pain/wiki/Immunity)
 * Opioids
 * Oxygen
 * Temperature
